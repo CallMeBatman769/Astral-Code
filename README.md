@@ -1,6 +1,9 @@
 # Astral-Code
 ------------------------------
 
+# !!PLEASE READ!!
+# DO NOT USE THE DISCORD MCP WITH YOUR MAIN DISCORD ACCOUNT! YOU WILL GET BANNED OR ATLEAST SUSPENDED FOR A WHILE!!!
+
 # Needed:
 1. Ollama needs to be installed.
 2. Ollama needs to be running and listening on localhost:11434 or a port/ip you can reach from your device
