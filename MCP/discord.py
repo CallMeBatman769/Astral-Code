@@ -42,6 +42,3 @@ def read_messages_specific(channel_id: str, user_id):
             return found
         elif response.status_code == 429:
             found += "Error: Rate limit. Ignore!"
-
-if __name__ == "__main__":
-    read_messages_specific("1433637847629435026","1012923586438234232")
