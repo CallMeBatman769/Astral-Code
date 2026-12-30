@@ -20,7 +20,7 @@ colorama.just_fix_windows_console()
 HISTORY = []
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL = "gemma4:12b"
-HOST = "igslilienthal.de"
+
 
 SYSTEM_PROMPT = """
 Respond to the users request. You have multiple tools you can use, here is a list of them by their names and how you should call them:
