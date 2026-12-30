@@ -13,7 +13,7 @@ import colorama
 from colorama import Fore, Style as ColaramaStyle
 from rich.prompt import Prompt
 from MCP.discord import send_message, read_messages_specific
-from MCP.iserv import get_mails
+
 
 
 colorama.just_fix_windows_console()
